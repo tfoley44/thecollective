@@ -1,5 +1,6 @@
 export const contactEmail = "contact@thefoleycollective.com";
 export const navigation = [
+  { label: "Idea Studio", href: "/idea-studio/" },
   { label: "What we do", href: "/#services" },
   { label: "Our approach", href: "/#approach" },
   { label: "The collective", href: "/#collective" },

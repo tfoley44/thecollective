@@ -3,5 +3,10 @@
   "framework": "nextjs",
   "installCommand": "npm install -g pnpm@11.25.0 && pnpm install --frozen-lockfile",
   "buildCommand": "pnpm build && node scripts/verify-vercel-build.mjs",
-  "outputDirectory": ".next"
+  "outputDirectory": ".next",
+  "git": {
+    "deploymentEnabled": {
+      "feature/planning-only-idea-studio": false
+    }
+  }
 }

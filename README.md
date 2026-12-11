@@ -1,10 +1,18 @@
 # The Foley Collective — App Development
 
-A clean, light, minimal Next.js 15 / React 19 / Tailwind CSS 4 marketing website. Pages: homepage, project inquiry page, and privacy notice. Homepage sections cover capabilities, app strategy/design/development/launch, process, the collective, FAQ, and inquiry CTAs.
+A clean, light, minimal Next.js 15 / React 19 / Tailwind CSS 4 marketing website. Pages: homepage, App Idea Studio, project inquiry page, and privacy notice. Homepage sections cover capabilities, app strategy/design/development/launch, process, the collective, FAQ, and inquiry CTAs.
+
+## Planning-only release candidate
+
+This branch prepares the guided Idea Studio; it is not a published release. Visitors can choose one of three starting paths, answer focused questions, edit a first-release brief, and copy or download it without an account or email gate. The separate contact link does not transfer or attach the brief. AI and secure review are unavailable without explicit activation and their own valid service configuration.
+
+Automatic Vercel Git deployments are disabled **only** for `feature/planning-only-idea-studio` in `vercel.json`. This does not disable deployment from `main`: do not merge, manually deploy, or enable Preview deployment without separate approval. Existing production film, captions, logos, favicon, and inquiry delivery source are preserved.
+
+Read [the limited-release handoff](docs/planning-only-release.md) before configuring or releasing this candidate. No Development credentials, database migrations, or live-data fixture tools are included.
 
 ## Run locally
 
-Use Node.js 22 and pnpm 11.25.0. The package manager and lockfile are pinned.
+Use Node.js 24 to match the existing Vercel project and pnpm 11.25.0. The existing Dockerfile remains on Node.js 22; that separate publication path is unchanged. The package manager and lockfile are pinned.
 
 ```sh
 npm install -g pnpm@11.25.0
@@ -18,7 +26,7 @@ pnpm build
 node scripts/verify-vercel-build.mjs
 ```
 
-`pnpm check` runs formatting checks, strict TypeScript checks, and 20 mocked regression tests. Use `pnpm format` to apply the checked-in formatting conventions. Tests never send real email.
+`pnpm check` runs formatting checks, strict TypeScript checks, and the included mocked inquiry/Studio regressions. Use `pnpm format` to apply the checked-in formatting conventions. Tests never send real email, call a live AI provider, or write to a live database. The separate Development SQL, lifecycle, recovery, readiness, live-roundtrip, and operations suites are not part of this reduced handoff.
 
 The current V3 uses normal Next.js server hosting. It is **not a static export**: `/api/inquiries/` requires a server. Keep `distDir: ".next"` in `next.config.ts` and `outputDirectory: ".next"` in `vercel.json`. The previously successful V2 output-directory correction is retained. Do not publish the old `out/` folder for V3, since it cannot run the email endpoint.
 

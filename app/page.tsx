@@ -15,6 +15,7 @@ import {
 import { BrandFilm } from "../components/brand-film";
 import { ProductShowcase } from "../components/product-showcase";
 import { faqs, process, services } from "../lib/content";
+import { StudioIntro } from "../components/studio-intro";
 
 const serviceIcons = {
   compass: Compass,
@@ -44,8 +45,8 @@ export default function HomePage() {
             <br className="desktop-break" /> built for the people who use them.
           </p>
           <div className="hero-actions">
-            <Link href="/contact" className="button button-primary">
-              Let’s build your app <ArrowUpRight size={17} />
+            <Link href="/idea-studio/" className="button button-primary">
+              Shape your app idea <ArrowUpRight size={17} />
             </Link>
             <Link href="#film" className="hero-secondary">
               Watch the film (0:30) <Play size={15} />
@@ -74,6 +75,7 @@ export default function HomePage() {
           <Layers size={19} /> MVPs & new ventures
         </div>
       </div>
+      <StudioIntro />
       <BrandFilm />
       <section id="services" className="services-section shell section-space">
         <div className="section-heading">
