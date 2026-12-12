@@ -38,3 +38,12 @@ Earlier entries describe historical delivery stages, including the retired mailt
 - [x] Add pinned formatting conventions, `pnpm format`, `pnpm format:check`, and `pnpm check`; extend mocked regressions from 15 to 20 and compile the test fixture with strict TypeScript settings.
 - [x] Final production build and focused behavior-equivalence review of the cleaned source. Build and 20 tests passed; 80 old/new handler comparisons matched; effective stylesheet declarations matched at 10 widths; read-only review found no confirmed regressions.
 - [x] Save and package the cleaned source separately from the working Vercel production deployment. Keep live environment settings, DNS, and user repository changes untouched. The complete cleaned source ZIP is packaged from the canonical commit; it is not a Vercel deployment.
+
+## Planning-only Studio candidate — December 10, 2026
+
+This section supersedes historical handoff assumptions for the candidate only; it does not claim a new deployment.
+
+- [x] Prepare an isolated feature-branch candidate in the existing production repository without merging or publishing. Prevent automatic Vercel deployments for that branch only. Preserve the existing film/captions, branding/favicon and inquiry code; exclude Development credentials/history, private documents, vaults, database migrations and live-data fixture tools. Open the draft pull request only after verification; its GitHub URL is the external handoff record.
+- [x] Validate the integrated candidate with Node.js 24, frozen dependencies, formatting, TypeScript, included mocked regressions, normal Next.js build, manifest verification and non-submitting local HTTP probes. Guided planning must require no Studio credentials; no AI actions, Studio contact/save form or automatic contact transfer may appear in the limited profile. Evidence: Node.js 24.24.0, 209 passing tests, normal Next.js build/manifests and credential-free local HTTP checks; redacted staged-diff scan found no leaks.
+- [ ] Separately authorize and verify a Vercel Preview and explicit environment switches before release. No Preview deployment is authorized by this PR preparation.
+- [ ] Separately authorize publication/merge and any live inquiry-delivery test. Encrypted review storage, marketing, new video and further lifecycle development remain deferred until the smaller release is live.
